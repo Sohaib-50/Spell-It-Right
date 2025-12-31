@@ -1,0 +1,173 @@
+{
+  "congratulations": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T14:55:43.659552",
+    "level": 2
+  },
+  "committee": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:04.847068",
+    "level": 3
+  },
+  "address": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:07.046861",
+    "level": 3
+  },
+  "separate": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:45.926685",
+    "level": 3
+  },
+  "opportunity": {
+    "attempts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "last_attempt": "2025-12-31T15:03:51.396246",
+    "level": 1
+  },
+  "professional": {
+    "attempts": [
+      0,
+      1
+    ],
+    "last_attempt": "2025-12-31T14:56:55.363368",
+    "level": 2
+  },
+  "privilege": {
+    "attempts": [
+      0,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:02.298020",
+    "level": 2
+  },
+  "military": {
+    "attempts": [
+      0,
+      1
+    ],
+    "last_attempt": "2025-12-31T14:57:27.912752",
+    "level": 2
+  },
+  "accommodation": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T14:56:38.032669",
+    "level": 2
+  },
+  "necessarily": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:32.746485",
+    "level": 3
+  },
+  "occurrence": {
+    "attempts": [
+      0,
+      0
+    ],
+    "last_attempt": "2025-12-31T14:57:46.119811",
+    "level": 1
+  },
+  "accommodate": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T14:56:59.193775",
+    "level": 2
+  },
+  "recommend": {
+    "attempts": [
+      0,
+      0
+    ],
+    "last_attempt": "2025-12-31T15:00:41.750419",
+    "level": 1
+  },
+  "achieve": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T14:57:23.423813",
+    "level": 2
+  },
+  "society": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T14:57:52.438893",
+    "level": 3
+  },
+  "belief": {
+    "attempts": [
+      0,
+      1
+    ],
+    "last_attempt": "2025-12-31T14:57:49.805813",
+    "level": 2
+  },
+  "receipt": {
+    "attempts": [
+      0,
+      0,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:58.623504",
+    "level": 2
+  },
+  "parallel": {
+    "attempts": [
+      1,
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:56.108667",
+    "level": 3
+  },
+  "definitely": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T15:00:45.224333",
+    "level": 2
+  },
+  "hierarchy": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:09.534260",
+    "level": 2
+  },
+  "appreciation": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:36.329480",
+    "level": 2
+  },
+  "approval": {
+    "attempts": [
+      1
+    ],
+    "last_attempt": "2025-12-31T15:03:42.142366",
+    "level": 2
+  }
+}
